@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let user = {
+            name:"Alex",
+            role:"Admin",
+            introduce:function(){
+                console.log(`Hello Iam ${this.name} and my role is ${this.role}`);
+            }
+        }
+        let details = {
+            age:25,
+            city:"Colombo"
+        }
+        console.log(Object.assign(user, details));
+        console.log(Object.keys(user));
+        console.log(Object.values(user));
+        console.log(Object.entries(user));
+    </script>
+</body>
+</html>

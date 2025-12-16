@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="textInput" type="text">
+    <button id="myButton">Click Me!</button>
+    <button onclick="startProcess()">Start Process</button>
+    <div class="dangerZone" style="border:2px solid red; padding:10px; margin-top:10px;">
+        <h2 id="dzt">Danger Zone</h2>
+        <p>Be careful with the actions you take here!</p>
+
+    </div>
+    <script>
+        let button = document.querySelector("#myButton");
+        button.addEventListener("click", ()=>{
+            alert("Button was clicked!");
+        });
+
+        let input1 = document.querySelector("#textInput");
+        input1.addEventListener("change", ()=>{
+            console.log("Input field is changed");
+        });
+
+        input1.onfocus = ()=>{
+            console.log("Input field is focused");
+        };
+
+        let dangerZone = document.querySelector(".dangerZone");
+        dangerZone.addEventListener("mouseleave", ()=>{
+            console.log("You are leaving the danger zone!");
+        });
+
+        startProcess = ()=>{
+            let name = prompt("Enter your name:");
+            let con = confirm("Do you want to proceed?");
+            let dangerText = document.querySelector("#dzt");
+            if(con){
+                dangerText.innerHTML = `Welcome, ${name}, to the Danger Zone!`;
+            }
+        }
+    </script>
+</body>
+</html>

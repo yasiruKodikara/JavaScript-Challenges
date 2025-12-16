@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <input type="text" id="num1" placeholder="Enter first number">
+        <input type="text" id="num2" placeholder="Enter second number">
+
+        <select id="operation">
+            <option value="CE">Check Equality</option>
+            <option value="CT">Check Type</option>
+        </select>
+
+        <button type="button" onclick="performOperation()">Calculate</button>
+            
+    </form>
+    <script>
+        
+
+        function performOperation(){
+            let num1 = Number(document.getElementById("num1").value);
+            let num2 = Number(document.getElementById("num2").value);
+            let operation = document.getElementById("operation");
+            switch(operation.value){
+                case "CE":
+                    if(num1 === num2){
+                        alert("The numbers are equal");
+                    }else{
+                        alert("The numbers are not equal");
+                    }
+                    break;
+                case "CT":
+                    if(typeof num1 === typeof num2){
+                        alert("The numbers are of the same type");
+                    }
+            }
+        }
+    </script>
+</body>
+</html>

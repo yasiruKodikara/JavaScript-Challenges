@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="menu">
+
+    </ul>
+    <script>
+        let profile = {
+            name:null,
+            role:null,
+            city:null
+        };
+        profile.name = "David";
+        profile.role = "Engineer";
+        profile.city = "New York";
+
+        console.log(profile);
+        for (let key in profile){
+            console.log(key + ": " + profile[key]);
+        }
+
+
+        let menuItems = ["Home","About","Services","Contact"];
+        let menu = document.querySelector("#menu");
+        for (let item of menuItems){
+            let li = document.createElement("li");
+            let text = document.createTextNode(item);
+            li.appendChild(text);
+            menu.appendChild(li);
+        }
+        
+    </script>
+</body>
+</html>

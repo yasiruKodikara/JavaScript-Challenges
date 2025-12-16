@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let x = 1;
+        let members = [];
+        while(x<=10){
+            if(x==7){
+                break
+            }
+            console.log(x);
+            x++;
+        };
+
+        do{
+            console.log("I ran once!");
+        }while(false);
+
+        let colors = ["red","green","blue","yellow"];
+        for (let color of colors){
+            console.log(color);
+        };
+        for (let index in colors){
+            console.log(colors[index]);
+        }
+
+        let team =[
+            {name:"Alice",role:"Developer"},
+            {name:"Bob",role:"Designer"},
+            {name:"Charlie",role:"Manager"}
+        ]
+
+        console.log(typeof team);
+        for (let member of team){
+            console.log(`${member.name} is a ${member.role}`);
+        }
+
+        for (let member of team){
+            members.push(member.name);
+        };
+        console.log(members);
+    </script>
+</body>
+</html>

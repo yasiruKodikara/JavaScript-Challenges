@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .highlight {
+            color: blue;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="changeContent()">Change Content</button>
+    <h1 id="header"></h1>
+    <p class="text-content"></p>
+    <p class="text-content"></p>
+    <a href="https://www.googole.com" target="_blank" id="googleLink">Go to Google</a>
+    <script>
+        let head = document.getElementById("header");
+        let para2 = document.getElementsByClassName("text-content")[1];
+        let google = document.getElementById("googleLink");
+
+        function changeContent(){
+            head.innerHTML = "Welcome to the DOM Manipulation Example";
+            para2.innerHTML = "This paragraph has been changed using JavaScript.";
+            google.href = "https://www.youtube.com";
+
+            para2.classList.add("highlight");
+        }
+    </script>
+</body>
+</html>
